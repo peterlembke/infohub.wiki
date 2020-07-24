@@ -3,11 +3,12 @@ Welcome to the infohub wiki!
 Here you will find articles and links to resources on other sites.
 
 
+
 Article name|English|Swedish|Video
 ---|---|---|---
 What is Infohub?|[-](http://infohub.se)|[-](http://infohub.se)|[-](http://infohub.se)
 Infohub privacy|[-](http://infohub.se)|[-](http://infohub.se)|[-](http://infohub.se)
-Infohub installation|[Yes](http://infohub.se)|[-](http://infohub.se)|[-](http://infohub.se)
+Infohub installation|[Yes](https://github.com/peterlembke/infohub/wiki/Infohub-installation)|[-](http://infohub.se)|[-](http://infohub.se)
 Why is Infohub fast?|[-](http://infohub.se)|[-](http://infohub.se)|[-](http://infohub.se)
 Infohub developer|[-](http://infohub.se)|[-](http://infohub.se)|[-](http://infohub.se)
 Infohub on Raspberry Pi 3|[-](http://infohub.se)|[-](http://infohub.se)|[-](http://infohub.se)

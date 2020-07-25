@@ -5,7 +5,7 @@ Here you will find articles and links to resources on other sites.
 Article name|English|Swedish|Video
 ---|---|---|---
 What is Infohub?|[-](http://infohub.se)|[-](http://infohub.se)|[-](http://infohub.se)
-Infohub privacy|[-](http://infohub.se)|[-](http://infohub.se)|[-](http://infohub.se)
+Infohub privacy|[Yes](https://github.com/peterlembke/infohub/wiki/Infohub-privacy)|[-](http://infohub.se)|[-](http://infohub.se)
 Infohub installation|[Yes](https://github.com/peterlembke/infohub/wiki/Infohub-installation)|[-](http://infohub.se)|[-](http://infohub.se)
 Why is Infohub fast?|[-](http://infohub.se)|[-](http://infohub.se)|[-](http://infohub.se)
 Infohub developer|[-](http://infohub.se)|[-](http://infohub.se)|[-](http://infohub.se)

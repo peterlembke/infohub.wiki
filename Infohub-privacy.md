@@ -1,4 +1,4 @@
-Audience: Privacy enthusiasts
+Audience: Privacy enthusiasts  
 Read time: 4 minutes
 
 Hi. My name is Peter and I am the creator of Infohub.
